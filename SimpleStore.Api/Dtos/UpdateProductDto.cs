@@ -1,7 +1,9 @@
+using System.ComponentModel.DataAnnotations;
+
 namespace SimpleStore.Api.Dtos;
 
 public record class UpdateProductDto(
-    string Name,
-    decimal Price,
+    [Required][StringLength(50)] string Name,
+    [Range(1, 1000)] decimal Price,
     DateOnly ReleaseDate
 );
