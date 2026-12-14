@@ -1,0 +1,25 @@
+GET http://localhost:5185/products
+
+###
+GET http://localhost:5185/products/1
+
+###
+POST http://localhost:5185/products
+Content-Type:  application/json
+
+{
+    "name": "lostq",
+    "price": 15.59,
+    "releaseDate": "2014-11-04"
+}
+
+###
+PUT http://localhost:5185/products/4
+Content-Type: application/json
+
+{
+    "id": 4,
+    "name": "lostq",
+    "price": 7.59,
+    "releaseDate": "2014-11-04"
+}
