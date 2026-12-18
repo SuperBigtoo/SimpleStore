@@ -7,9 +7,9 @@ public static class ProductsEndPoints
     const string GetProductByIdEndPointName = "GetProductById";
 
     private static readonly List<ProductDto> productDtos = [
-        new (1, "Meofq", 9.99m, new DateOnly(2002, 4, 23)),
-        new (2, "Tofujq", 5.99m, new DateOnly(2001, 7, 15)),
-        new (3, "Somq", 13.99m, new DateOnly(2012, 4, 16))
+        new (1, "Meofq", 9.99m, "Silly",new DateOnly(2002, 4, 23)),
+        new (2, "Tofujq", 5.99m, "King",new DateOnly(2001, 7, 15)),
+        new (3, "Somq", 13.99m, "Silly",new DateOnly(2012, 4, 16))
     ];
 
     public static void MapProductsEndPoints(this WebApplication app)
@@ -35,6 +35,7 @@ public static class ProductsEndPoints
                 productDtos.Count + 1,
                 newProduct.Name,
                 newProduct.Price,
+                newProduct.Tag,
                 newProduct.ReleaseDate
             );
 
@@ -55,6 +56,7 @@ public static class ProductsEndPoints
                 id,
                 updateProduct.Name,
                 updateProduct.Price,
+                updateProduct.Tag,
                 updateProduct.ReleaseDate
             );
 
