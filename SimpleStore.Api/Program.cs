@@ -11,4 +11,5 @@ builder.Services.AddSqlite<SimpleStoreContext>(connectionString);
 
 var app = builder.Build();
 app.MapProductsEndPoints();
+app.MigrateDb();
 app.Run();
