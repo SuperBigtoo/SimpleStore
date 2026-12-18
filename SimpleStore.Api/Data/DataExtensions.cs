@@ -1,5 +1,6 @@
 using System;
 using Microsoft.EntityFrameworkCore;
+using SimpleStore.Api.Models;
 
 namespace SimpleStore.Api.Data;
 
@@ -11,5 +12,26 @@ public static class DataExtensions
         var DbContext = scope.ServiceProvider
             .GetRequiredService<SimpleStoreContext>();
         DbContext.Database.Migrate();
+    }
+
+    public static void AddSimpleStoreDb(this WebApplicationBuilder builder)
+    {
+        var connectionString = "Data Source=SimpleStore.db";
+        builder.Services.AddSqlite<SimpleStoreContext>(
+            connectionString,
+            optionsAction: options => options.UseSeeding((context, _) =>
+            {
+                if (!context.Set<Tag>().Any())
+                {
+                    context.Set<Tag>().AddRange(
+                        new Tag { Name = "Silly" },
+                        new Tag { Name = "King"},
+                        new Tag { Name = "Queen" }
+                    );
+
+                    context.SaveChanges();
+                }
+            })
+        );
     }
 }

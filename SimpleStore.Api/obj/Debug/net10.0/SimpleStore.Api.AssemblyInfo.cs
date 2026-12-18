@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SimpleStore.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+137f786ac3b7006eb9b62e94849832179d717b88")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1eca8054483e0235cecb5d63b264bbb756a2396c")]
 [assembly: System.Reflection.AssemblyProductAttribute("SimpleStore.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SimpleStore.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
