@@ -1,9 +1,9 @@
 namespace SimpleStore.Api.Dtos;
 
-public record class ProductDto(
+public record class ProductDetailsDto(
     int Id,
     string Name,
     decimal Price,
-    string Tag,
+    int TagId,
     DateOnly ReleaseDate
 );

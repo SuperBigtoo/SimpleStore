@@ -10,6 +10,7 @@ builder.AddSimpleStoreDb();
 
 var app = builder.Build();
 app.MapProductsEndPoints();
+app.MapTagsEndPoints();
 app.MigrateDb();
 
 app.Run();

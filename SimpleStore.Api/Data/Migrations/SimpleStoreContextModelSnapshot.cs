@@ -27,6 +27,9 @@ namespace SimpleStore.Api.Data.Migrations
                         .IsRequired()
                         .HasColumnType("TEXT");
 
+                    b.Property<decimal>("Price")
+                        .HasColumnType("TEXT");
+
                     b.Property<DateOnly>("ReleaseDate")
                         .HasColumnType("TEXT");
 

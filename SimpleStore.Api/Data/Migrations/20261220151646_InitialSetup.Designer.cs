@@ -11,7 +11,7 @@ using SimpleStore.Api.Data;
 namespace SimpleStore.Api.Data.Migrations
 {
     [DbContext(typeof(SimpleStoreContext))]
-    [Migration("20261218145148_InitialSetup")]
+    [Migration("20261220151646_InitialSetup")]
     partial class InitialSetup
     {
         /// <inheritdoc />
@@ -28,6 +28,9 @@ namespace SimpleStore.Api.Data.Migrations
 
                     b.Property<string>("Name")
                         .IsRequired()
+                        .HasColumnType("TEXT");
+
+                    b.Property<decimal>("Price")
                         .HasColumnType("TEXT");
 
                     b.Property<DateOnly>("ReleaseDate")

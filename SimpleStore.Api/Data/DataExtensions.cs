@@ -16,7 +16,10 @@ public static class DataExtensions
 
     public static void AddSimpleStoreDb(this WebApplicationBuilder builder)
     {
-        var connectionString = "Data Source=SimpleStore.db";
+        var connectionString = builder.Configuration.GetConnectionString("SimpleStore");
+
+        // Use DbContext as a scoped to ensures that a new instance of DbContext is created per request
+
         builder.Services.AddSqlite<SimpleStoreContext>(
             connectionString,
             optionsAction: options => options.UseSeeding((context, _) =>

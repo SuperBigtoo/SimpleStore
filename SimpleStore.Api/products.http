@@ -8,22 +8,28 @@ POST http://localhost:5185/products
 Content-Type:  application/json
 
 {
-    "name": "Lostq",
-    "price": 15.59,
-    "tag": "Silly",
-    "releaseDate": "2014-11-04"
+    "name": "Meof",
+    "price": 69,
+    "tagId": 2,
+    "releaseDate": "2002-04-23"
 }
 
 ###
-PUT http://localhost:5185/products/4
+PUT http://localhost:5185/products/1
 Content-Type: application/json
 
 {
     "name": "Lostq",
-    "price": 7.59,
-    "tag": "Mot Silly Mow",
+    "price": 5,
+    "tagId": 3,
     "releaseDate": "2014-11-04"
 }
 
 ###
 DELETE http://localhost:5185/products/1
+
+###
+GET http://localhost:5185/tags
+
+###
+GET http://localhost:5185/tags/1
