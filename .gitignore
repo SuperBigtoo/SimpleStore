@@ -300,6 +300,13 @@ FakesAssemblies/
 .ntvs_analysis.dat
 node_modules/
 
+# Vite build output
+SimpleStore.React/dist/
+
+# Local Vite environment files
+SimpleStore.React/.env*
+!SimpleStore.React/.env.example
+
 # Visual Studio 6 build log
 *.plg
 
